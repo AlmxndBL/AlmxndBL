@@ -16,10 +16,6 @@
 
 <br/>
 
-## 👨‍💻 About Me
-
-I'm **Chaiyakorn (Jack)**, a **Software Engineer & TPQI-Certified System Developer (Level 3)** specializing in modern full-stack web architectures, distributed backend platforms, and deterministic AI agent infrastructure. I engineer production-grade systems with clean architecture, strict type safety, modular design, and verifiable quality.
-
 - 🚀 **Full-Stack & Cloud Architecture** — Architecting robust end-to-end platforms from high-throughput database schemas and REST/RPC APIs to responsive, reactive user interfaces (Nuxt 4, Next.js 15, .NET 8, PostgreSQL).
 - ⚡ **AI Agent Infrastructure & DevTooling** — Pioneering deterministic agent control planes ([Apex-core](https://github.com/AlmxndBL/Apex-core)) and universal MCP hubs ([Nexus](https://github.com/AlmxndBL/nexus)), achieving empirical token economy and sub-second AST cartography.
 - 🎯 **Engineering Standards & Reliability** — Committed to rigorous engineering hygiene, automated verification (Vitest, Docker), transactional consistency, and maintainable systems.
