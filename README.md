@@ -108,81 +108,11 @@
 
 <br/>
 
-## 🔬 3. Applied AI, Data Science & Research
-
-<table width="100%">
-  <tr>
-    <!-- Research Project: Drought Risk Assessment -->
-    <td width="50%" valign="top">
-      <h3>🛰️ Satellite Drought Risk Assessment &nbsp;&nbsp; <img src="https://img.shields.io/badge/Research-SCI--TECH%202026-6366F1?style=flat-square" alt="SCI-TECH 2026" valign="middle"/></h3>
-      <p>Geospatial analysis and environmental risk assessment leveraging Google Earth Engine (GEE) and Sentinel-2 multispectral satellite imagery. Formulated drought risk mapping across Buriram province using remote sensing indices (NDVI, NDWI, VCI) and spatial statistical modeling.</p>
-      <sub><b>Tech Stack:</b> Google Earth Engine (GEE), Python, Sentinel-2 Remote Sensing, GIS Spatial Analysis</sub>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Publication-Academic%20Conference%20Paper-4338CA?style=flat-square" alt="Conference Paper"/>
-    </td>
-    <!-- Super AI Engineer -->
-    <td width="50%" valign="top">
-      <h3>🏆 Super AI Engineer Season 5 &nbsp;&nbsp; <img src="https://img.shields.io/badge/Level-Innovator-F59E0B?style=flat-square" alt="Innovator" valign="middle"/></h3>
-      <p>Selected for Thailand's premier national AI development program (Advanced Track). Trained and evaluated in machine learning engineering, deep neural network architectures, computer vision pipelines, and production AI system deployment.</p>
-      <sub><b>Focus:</b> Deep Learning, Computer Vision, Machine Learning Pipelines, MLOps</sub>
-      <br/><br/>
-      <a href="./certificate/Super_AI_Engineer_ss5_2025.png"><img src="https://img.shields.io/badge/View-Certificate-F59E0B?style=flat-square" alt="View Certificate"/></a>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-## 🏅 Certificates & Professional Qualifications
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h4>💼 System Developer Level 3 (นักพัฒนาระบบ ระดับ 3)</h4>
-      <p>สถาบันคุณวุฒิวิชาชีพ (องค์การมหาชน) — TPQI<br/>
-      <i>สาขาวิชาชีพอุตสาหกรรมดิจิทัล — มาตรฐานคุณวุฒิวิชาชีพแห่งชาติ</i></p>
-      <sub>📅 6 กุมภาพันธ์ 2569</sub><br/><br/>
-      <a href="./certificate/Systems Developer Level 3.pdf"><img src="https://img.shields.io/badge/View-Certificate-6366F1?style=flat-square" alt="View Certificate"/></a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>☁️ AWS Cloud Foundation Program</h4>
-      <p>AWS & ERT (The Enterprise Resources Training)<br/>
-      <i>Cloud Infrastructure · Core AWS Services · Cloud Architecture</i></p>
-      <sub>📅 3 July 2026</sub><br/><br/>
-      <a href="./certificate/AWS%20Cloud%20Foundation%20Program.pdf"><img src="https://img.shields.io/badge/View-Certificate-FF9900?style=flat-square&logo=amazonaws&logoColor=white" alt="View Certificate"/></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🏆 Super AI Engineer Season 5 — Innovator Level</h4>
-      <p>Super AI Engineer Development Program 2025<br/>
-      <i>National AI Development Program — Advanced Track</i></p>
-      <sub>📅 2025</sub><br/><br/>
-      <a href="./certificate/Super_AI_Engineer_ss5_2025.png"><img src="https://img.shields.io/badge/View-Certificate-F59E0B?style=flat-square" alt="View Certificate"/></a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🏅 8th BRICC National Festival 2025 — Top 20 Teams</h4>
-      <p>Buriram Rajabhat University<br/>
-      <i>งานราชภัฏหลักชาวบ้านดิจิทัล ครั้งที่ 8 — การแข่งขันระดับอุดมศึกษา</i></p>
-      <sub>📅 14 กุมภาพันธ์ 2568</sub><br/><br/>
-      <a href="./certificate/เกียรติบัตร-bricc-2025-20ทีม.pdf"><img src="https://img.shields.io/badge/View-Certificate-10B981?style=flat-square" alt="View Certificate"/></a>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <a href="./certificate"><img src="https://img.shields.io/badge/Browse-All%20Certificates%20Directory-6366F1?style=flat-square&logo=github" alt="Browse All Certificates"/></a>
-</p>
-
-<br/>
-
 <div align="center">
 
 ## Let's Connect
 
-<a href="mailto:chaiyakorn.y04@gmail.com">
-  <img src="https://img.shields.io/badge/Email-chaiyakorn.y04@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="email" />
-</a>
+
 &nbsp;
 <a href="https://github.com/AlmxndBL">
   <img src="https://img.shields.io/badge/GitHub-AlmxndBL-181717?style=flat-square&logo=github&logoColor=white" alt="github" />
@@ -191,7 +121,5 @@
 <br/><br/>
 
 <sub><i>Architecting scalable, reliable software with clean design and verifiable craftsmanship.</i></sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:6366F1,100:8B5CF6&height=120&section=footer" width="100%"/>
 
 </div>
